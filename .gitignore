@@ -36,3 +36,4 @@ build/
 .vs/
 out/
 .vscode/
+.github/copilot-instructions.md
